@@ -1,8 +1,6 @@
 <p align="center">
-  <img src="assets/kea.svg" width="72" height="72" alt="tinkea pixel kea" />
+  <img src="assets/og-banner.webp" width="100%" alt="tinkea — One admin board for your Jellyfin server. Pixel kea on a mossy hill beside a home server under northern lights." />
 </p>
-
-<h1 align="center">tinkea</h1>
 
 <p align="center">
   <strong>Your media server, run from one admin board.</strong><br />
@@ -21,7 +19,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/admin-board.webp" width="100%" alt="kea.portal admin board showing backups, active streams, pending tasks, storage capacity, and system telemetry" />
+  <img src="assets/admin-board.webp" width="100%" alt="kea.portal admin board in English showing backups, active streams, pending tasks, and storage space" />
   <br />
   <sub><strong>kea.portal</strong> — Admin board · Admin-Board</sub>
 </p>
