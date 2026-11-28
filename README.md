@@ -1,18 +1,86 @@
-# tinkea
+<p align="center">
+  <img src="assets/kea.svg" width="72" height="72" alt="tinkea pixel kea" />
+</p>
 
-Your media server, run from one admin board.
+<h1 align="center">tinkea</h1>
 
-This repository is an overview of the tinkea projects. It holds no code. Development, issues and merge requests are on
-GitLab: <https://gitlab.com/scriptingbirds/tinkea>.
+<p align="center">
+  <strong>Your media server, run from one admin board.</strong><br />
+  <span>Dein Medienserver, gesteuert von einem Admin-Board.</span>
+</p>
 
-## Projects
+<p align="center">
+  <a href="https://tinkea.app">Website</a> ·
+  <a href="https://tinkea.app/docs">Docs (EN)</a> ·
+  <a href="https://tinkea.app/de/docs">Doku (DE)</a> ·
+  <a href="https://gitlab.com/scriptingbirds/tinkea">GitLab</a>
+</p>
 
-| Project | What it does | License | Source |
-| --- | --- | --- | --- |
-| kea.portal | Self-hosted portal for a media library: members sign in, browse the catalogue, rate titles and request new ones. Includes an admin board. | AGPL-3.0-only | [GitLab](https://gitlab.com/scriptingbirds/tinkea/kea.portal) |
-| kea.chirp | Self-hosted subtitle generation for a media server. Runs locally, sends nothing to an external service. | Apache-2.0 | [GitLab](https://gitlab.com/scriptingbirds/tinkea/kea.chirp) |
+<p align="center">
+  <a href="#english"><strong>English</strong></a> · <a href="#deutsch"><strong>Deutsch</strong></a>
+</p>
 
-## Contributing and reporting problems
+---
 
-Open issues and merge requests on the GitLab project they concern. To report a vulnerability, follow the `SECURITY.md`
-of that project.
+## English
+
+Self-hosted open-source tools around an existing **Jellyfin** (or **Emby**) media server — built around one passkey-secured admin board instead of routine SSH sessions and five separate panels.
+
+> [!IMPORTANT]
+> **All development happens on GitLab:** [gitlab.com/scriptingbirds/tinkea](https://gitlab.com/scriptingbirds/tinkea)  
+> This GitHub repository is a public overview and holds no source code. Source repositories, releases, issues, and merge requests live on GitLab.
+
+### Projects
+
+| Project | What it does | Stack | License | Links |
+| --- | --- | --- | --- | --- |
+| **kea.portal** | Passkey-secured admin board (members, invitations, approvals, backups, and Docker controls) paired with a themeable member portal to browse the catalogue, rate titles, and request new ones. | Django · SvelteKit · Go | `AGPL-3.0-only` | [GitLab](https://gitlab.com/scriptingbirds/tinkea/kea.portal) · [Docs](https://tinkea.app/docs/portal) |
+| **kea.chirp** | On-demand subtitle generation triggered straight from the portal. Speech recognition, word alignment, and translation run locally on your hardware — nothing is sent to external services. | Python · WhisperX · llama.cpp | `Apache-2.0` | [GitLab](https://gitlab.com/scriptingbirds/tinkea/kea.chirp) · [Docs](https://tinkea.app/docs/chirp) |
+
+### What makes it pleasant to run
+
+- **One admin board, passkey-secured:** Invitations, request approvals, server status, backups, and an audit trail in one SvelteKit app — isolated from the member portal down to its own PostgreSQL role.
+- **Docker without SSH:** Start, stop, and update containers from the admin board through an optional Go agent exposing a fixed, typed set of operations on a Unix socket.
+- **A clean member portal:** Share an invite link; members pick a name and password, browse the library, rate titles, wish for new ones, or request missing subtitles.
+- **Local-first & privacy-respecting:** `kea.chirp` runs offline with a network-isolated publisher process for media-folder writes; [tinkea.app](https://tinkea.app) sets no cookies and loads no third-party resources.
+
+### Contributing & security
+
+Open issues and merge requests in the [GitLab project](https://gitlab.com/scriptingbirds/tinkea) they concern — issues and pull requests on GitHub are not monitored. To report a vulnerability, follow the `SECURITY.md` of that GitLab project.
+
+---
+
+## Deutsch
+
+Selbst gehostete Open-Source-Werkzeuge rund um einen bestehenden **Jellyfin**- (oder **Emby**-)Medienserver — gebündelt in einem per Passkey gesicherten Admin-Board statt ständiger SSH-Sitzungen und fünf getrennter Oberflächen.
+
+> [!IMPORTANT]
+> **Die gesamte Entwicklung findet auf GitLab statt:** [gitlab.com/scriptingbirds/tinkea](https://gitlab.com/scriptingbirds/tinkea)  
+> Dieses GitHub-Repository dient als öffentliche Übersicht und enthält keinen Quellcode. Repositories, Releases, Issues und Merge Requests liegen auf GitLab.
+
+### Projekte
+
+| Projekt | Aufgabe | Stack | Lizenz | Links |
+| --- | --- | --- | --- | --- |
+| **kea.portal** | Per Passkey gesichertes Admin-Board (Mitglieder, Einladungen, Freigaben, Sicherungen und Docker-Steuerung) plus themebares Mitglieder-Portal zum Stöbern, Bewerten und Wünschen von Titeln. | Django · SvelteKit · Go | `AGPL-3.0-only` | [GitLab](https://gitlab.com/scriptingbirds/tinkea/kea.portal) · [Doku](https://tinkea.app/de/docs/portal) |
+| **kea.chirp** | Untertitel-Generierung auf Knopfdruck direkt aus dem Portal. Spracherkennung, Wort-Alignment und Übersetzung laufen komplett lokal auf eigener Hardware — ohne externe Dienste. | Python · WhisperX · llama.cpp | `Apache-2.0` | [GitLab](https://gitlab.com/scriptingbirds/tinkea/kea.chirp) · [Doku](https://tinkea.app/de/docs/chirp) |
+
+### Warum es den Betrieb entspannt
+
+- **Ein Admin-Board mit Passkey:** Einladungen, Wunsch-Freigaben, Server-Status, Sicherungen und Audit-Protokoll in einer SvelteKit-App — bis hinunter zur eigenen PostgreSQL-Rolle vom Mitglieder-Portal getrennt.
+- **Docker ohne SSH:** Container direkt aus dem Admin-Board starten, stoppen und aktualisieren — über einen optionalen Go-Agenten mit fester Liste typisierter Operationen auf einem Unix-Socket.
+- **Schlankes Mitglieder-Portal:** Einladungslink verschicken; Mitglieder wählen Name und Passwort, stöbern im Katalog, bewerten Titel, wünschen Nachschub oder stoßen fehlende Untertitel an.
+- **Lokal & datensparsam:** `kea.chirp` arbeitet offline mit einem vom Netz getrennten Publisher-Prozess für den Schreibzugriff; auch [tinkea.app/de](https://tinkea.app/de) setzt keine Cookies und lädt keine Drittanbieter-Ressourcen.
+
+### Mitwirken & Sicherheit
+
+Issues und Merge Requests bitte direkt im jeweiligen [GitLab-Projekt](https://gitlab.com/scriptingbirds/tinkea) eröffnen — Issues und Pull Requests auf GitHub werden nicht bearbeitet. Sicherheitslücken bitte gemäß der `SECURITY.md` des betroffenen GitLab-Projekts melden.
+
+---
+
+<p align="center">
+  <sub>
+    Pixel kea mark (<code>assets/kea.svg</code>): CC0 1.0 Universal (<a href="LICENSE-ASSETS">LICENSE-ASSETS</a>) ·
+    <a href="https://scriptingbirds.dev">scriptingbirds</a>
+  </sub>
+</p>
