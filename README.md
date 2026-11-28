@@ -32,10 +32,15 @@ Self-hosted open-source tools around an existing **Jellyfin** (or **Emby**) medi
 
 ### Projects
 
-| Project | What it does | Stack | License | Links |
-| --- | --- | --- | --- | --- |
-| **kea.portal** | Passkey-secured admin board (members, invitations, approvals, backups, and Docker controls) paired with a themeable member portal to browse the catalogue, rate titles, and request new ones. | Django · SvelteKit · Go | `AGPL-3.0-only` | [GitLab](https://gitlab.com/scriptingbirds/tinkea/kea.portal) · [Docs](https://tinkea.app/docs/portal) |
-| **kea.chirp** | On-demand subtitle generation triggered straight from the portal. Speech recognition, word alignment, and translation run locally on your hardware — nothing is sent to external services. | Python · WhisperX · llama.cpp | `Apache-2.0` | [GitLab](https://gitlab.com/scriptingbirds/tinkea/kea.chirp) · [Docs](https://tinkea.app/docs/chirp) |
+#### kea.portal
+`Django · SvelteKit · Go` · `AGPL-3.0-only` · **[GitLab](https://gitlab.com/scriptingbirds/tinkea/kea.portal)** · **[Docs](https://tinkea.app/docs/portal)**
+
+Passkey-secured admin board (members, invitations, approvals, backups, and Docker controls) paired with a themeable member portal to browse the catalogue, rate titles, and request new ones.
+
+#### kea.chirp
+`Python · WhisperX · llama.cpp` · `Apache-2.0` · **[GitLab](https://gitlab.com/scriptingbirds/tinkea/kea.chirp)** · **[Docs](https://tinkea.app/docs/chirp)**
+
+On-demand subtitle generation triggered straight from the portal. Speech recognition, word alignment, and translation run locally on your hardware — nothing is sent to external services.
 
 ### What makes it pleasant to run
 
@@ -60,10 +65,15 @@ Selbst gehostete Open-Source-Werkzeuge rund um einen bestehenden **Jellyfin**- (
 
 ### Projekte
 
-| Projekt | Aufgabe | Stack | Lizenz | Links |
-| --- | --- | --- | --- | --- |
-| **kea.portal** | Per Passkey gesichertes Admin-Board (Mitglieder, Einladungen, Freigaben, Sicherungen und Docker-Steuerung) plus themebares Mitglieder-Portal zum Stöbern, Bewerten und Wünschen von Titeln. | Django · SvelteKit · Go | `AGPL-3.0-only` | [GitLab](https://gitlab.com/scriptingbirds/tinkea/kea.portal) · [Doku](https://tinkea.app/de/docs/portal) |
-| **kea.chirp** | Untertitel-Generierung auf Knopfdruck direkt aus dem Portal. Spracherkennung, Wort-Alignment und Übersetzung laufen komplett lokal auf eigener Hardware — ohne externe Dienste. | Python · WhisperX · llama.cpp | `Apache-2.0` | [GitLab](https://gitlab.com/scriptingbirds/tinkea/kea.chirp) · [Doku](https://tinkea.app/de/docs/chirp) |
+#### kea.portal
+`Django · SvelteKit · Go` · `AGPL-3.0-only` · **[GitLab](https://gitlab.com/scriptingbirds/tinkea/kea.portal)** · **[Doku](https://tinkea.app/de/docs/portal)**
+
+Per Passkey gesichertes Admin-Board (Mitglieder, Einladungen, Freigaben, Sicherungen und Docker-Steuerung) plus themebares Mitglieder-Portal zum Stöbern, Bewerten und Wünschen von Titeln.
+
+#### kea.chirp
+`Python · WhisperX · llama.cpp` · `Apache-2.0` · **[GitLab](https://gitlab.com/scriptingbirds/tinkea/kea.chirp)** · **[Doku](https://tinkea.app/de/docs/chirp)**
+
+Untertitel-Generierung auf Knopfdruck direkt aus dem Portal. Spracherkennung, Wort-Alignment und Übersetzung laufen komplett lokal auf eigener Hardware — ohne externe Dienste.
 
 ### Warum es den Betrieb entspannt
 
